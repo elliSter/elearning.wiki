@@ -1,1 +1,1 @@
-[ex](https://docs.google.com/spreadsheets/d/18ovUChLpntBfLyGf8dwES0sJEHzafvNaJXxm77wO8Sg/edit#gid=0)
+[Λειτουργικές Απαιτήσεις](https://docs.google.com/spreadsheets/d/1HLU4VSkJRzIpjqrvv8BbM5_O-6UpU1oqYArAMfFv6xY/edit?usp=sharing)
